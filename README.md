@@ -195,4 +195,5 @@ APK size. The static page is only enabled after that metadata contains a real
 download URL. GitHub Releases keeps previous APK assets available unless an
 older release or asset is manually deleted.
 #   a t t e n d a n c e - a p p 2  
+ #   a t t e n d a n c e - a p p 2  
  
